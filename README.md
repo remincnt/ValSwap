@@ -56,3 +56,8 @@ More improvements may come in future releases!
 If you find it useful, consider leaving a ⭐ on the repository. Feedback, suggestions and bug reports are always welcome.
 
 *ValSwap is an unofficial community project and is not affiliated with, endorsed by, or sponsored by Riot Games.*
+
+---
+
+<img width="1076" height="414" alt="89df65e0-4f4e-4a2c-bb99-ff842f71a1f0" src="https://github.com/user-attachments/assets/13ff41f5-8b42-40ee-9e12-f1df303e271e" />
+<img width="1620" height="664" alt="f7da0a95-7594-44a3-8737-4d2567038956" src="https://github.com/user-attachments/assets/1ca8159a-002a-4c64-a2c1-cc8ae77476c3" />
